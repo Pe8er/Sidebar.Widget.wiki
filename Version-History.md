@@ -4,7 +4,7 @@
 - fixed progress bar for Spotify
 - massive code cleanup
 
-# 2/16/16
+## 2/16/16
 
 - Replaced Playbox with Sidebar widget suite
 
