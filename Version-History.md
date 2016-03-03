@@ -1,5 +1,3 @@
-# Version History
-
 ## 3/3/16
 
 - better artwork handling
