@@ -1,3 +1,8 @@
+## 3/8/16
+
+- even better artwork handling: no downloading anymore. Next step: figure out how to fade it in nicely
+- made battery display more accurate
+
 ## 3/3/16
 
 - better artwork handling
