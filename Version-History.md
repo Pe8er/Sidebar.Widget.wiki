@@ -1,3 +1,8 @@
+## 3/11/16
+
+- [Battery] added fade effect
+- [World Clock] added 12/24 hour format switch. See `WorldClock.sh` to set it.
+
 ## 3/10/16
 
 - [Playbox] I went crazy:
