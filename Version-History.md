@@ -1,3 +1,11 @@
+## 3/10/16
+
+- [Playbox] I went crazy:
+- [Playbox] removed local artwork handling for iTunes, everything is grabbed from last.fm now;
+- [Playbox] the widget now stores song metadata in a plist file, and checks for it before pulling for new meta;
+- [Playbox] inappriopriately substantial code cleanup;
+- [Playbox] todo: make artwork loading into the widget smoother.
+
 ## 3/8/16
 
 - even better artwork handling: no downloading anymore. Next step: figure out how to fade it in nicely
