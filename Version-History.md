@@ -1,6 +1,7 @@
 ## 3/18/16
 
 - [Time Elapsed] Now you can specify the date in `index.coffee`. No need to fiddle with Applescript anymore.
+- [Battery] cleaned up CSS.
 
 ## 3/14/16
 
