@@ -2,6 +2,10 @@
 
 - [Time Elapsed] Now you can specify the date in `index.coffee`. No need to fiddle with Applescript anymore.
 
+## 3/14/16
+
+- [Playbox] the definite™ progress bar fix. Screw you, Spotify!
+
 ## 3/11/16
 
 - [Battery] added fade effect
