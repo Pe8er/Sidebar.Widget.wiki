@@ -1,3 +1,8 @@
+## 3/29/16
+
+- [Playbox] removed all Finder dependencies. Less errors as a result!
+- [Time Elapsed] improved the logic (I hope) and cleaned up the Applescript code some.
+
 ## 3/18/16
 
 - [Time Elapsed] Now you can specify the date in `index.coffee`. No need to fiddle with Applescript anymore.
