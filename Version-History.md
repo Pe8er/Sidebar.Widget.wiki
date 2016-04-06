@@ -1,3 +1,7 @@
+## 4/6/16
+
+- [World Clock] added a much easier way to customize the clocks. Take a look inside `index.coffee`!
+
 ## 3/29/16
 
 - [Playbox] removed all Finder dependencies. Less errors as a result!
